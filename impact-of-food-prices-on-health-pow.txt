@@ -1,0 +1,15 @@
+impact-of-food-prices-on-health-powerbi/
+├── README.md
+├── datasets/
+│   ├── cost-healthy-diet.csv
+│   ├── share-of-population-that-cannot-afford-a-healthy-diet.csv
+│   ├── prevalence-of-undernourishment.csv
+│   ├── food-price-anomalies.csv
+│   ├── share-employment-agriculture-industry-services.csv
+│   ├── unemployment-rate.csv
+│   └── Data_Dictionary.pdf
+├── powerbi/
+│   └── Impact_of_Food_Prices_on_Health.pbix
+└── images/
+    ├── dashboard_page1.png
+    └── dashboard_page2.png
